@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-bot-core",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp modular con Baileys v7, MongoDB y soporte RPG",
+  "type": "module",
+  "engines": {
+    "node": ">=17.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "dotenv": "^16.0.0",
+    "mongodb": "^7.2.0",
+    "mongoose": "^8.0.0",
+    "pino": "^8.0.0",
+    "qrcode": "^1.5.4"
+  }
+}
